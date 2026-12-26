@@ -18,7 +18,7 @@ Role:
 
 Prachi Paul  
 ID No.: 00724105101131  
-Email: prachi.cse.00724105101131@aust.edu  
+Email: prachipaul1000@gmail.com  
 Role:  
 
 ## 1. Project Overview  
