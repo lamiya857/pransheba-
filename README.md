@@ -7,12 +7,12 @@ Role:
 
 Sumaya Rahman Ornee  
 ID No.: 00724105101110  
-Email:sumaya.cse.00724105101110@aust.edu    
+Email:orneeislam2@gmail.com    
 Role:  
 
 Sanjida Islam  
 ID No.: 00724105101125  
-Email: sanjida.cse.00724105101125@aust.edu  
+Email:   
 Role:  
 
 
